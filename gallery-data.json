@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T12:16:12.170Z",
+  "updatedAt": "2026-12-14T22:07:04.993Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797286024575",
+      "path": "media/1797286022578_card-file.jpeg",
+      "name": "징조",
+      "category": "sky",
+      "type": "image"
+    },
     {
       "id": "card-1795608971683",
       "path": "media/1795608969523_22.jpg",
