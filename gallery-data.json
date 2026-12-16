@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:07:04.993Z",
+  "updatedAt": "2026-12-16T08:47:58.413Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797410877962",
+      "path": "media/1797410874382_gallery-xmas-2026-12-16.png",
+      "name": "눈 내리는 성탄 교회",
+      "category": "season",
+      "type": "image"
+    },
     {
       "id": "card-1797286024575",
       "path": "media/1797286022578_card-file.jpeg",
