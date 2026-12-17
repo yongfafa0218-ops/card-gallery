@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:47:58.413Z",
+  "updatedAt": "2026-12-17T01:16:05.476Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797470164166",
+      "path": "media/1797470148214_gallery-xmas-2026-12-17.jpg",
+      "name": "성탄 창가와 고양이",
+      "category": "season",
+      "type": "image"
+    },
     {
       "id": "card-1797410877962",
       "path": "media/1797410874382_gallery-xmas-2026-12-16.png",
