@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:27:29.626Z",
+  "updatedAt": "2026-12-17T22:31:12.111Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797546671204",
+      "path": "media/1797546647283_gallery-advent-2026-12-18.jpg",
+      "name": "대강절의 촛불",
+      "category": "season",
+      "type": "image"
+    },
     {
       "id": "card-1797546448414",
       "path": "media/1797546442736_gallery-xmas-2026-12-18.jpg",
