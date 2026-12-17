@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T01:16:05.476Z",
+  "updatedAt": "2026-12-17T22:27:29.626Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797546448414",
+      "path": "media/1797546442736_gallery-xmas-2026-12-18.jpg",
+      "name": "성탄 숲속 오두막",
+      "category": "season",
+      "type": "image"
+    },
     {
       "id": "card-1797470164166",
       "path": "media/1797470148214_gallery-xmas-2026-12-17.jpg",
