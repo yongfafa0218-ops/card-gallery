@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:31:12.111Z",
+  "updatedAt": "2026-12-17T22:37:32.922Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797547051242",
+      "path": "media/1797547019530_gallery-bible-2026-12-18.jpg",
+      "name": "베들레헴의 겨울 들판",
+      "category": "sky",
+      "type": "image"
+    },
     {
       "id": "card-1797546671204",
       "path": "media/1797546647283_gallery-advent-2026-12-18.jpg",
