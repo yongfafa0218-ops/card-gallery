@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:37:32.922Z",
+  "updatedAt": "2026-12-19T01:09:30.924Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797642568983",
+      "path": "media/1797642531138_gallery-xmas-2026-12-19.jpg",
+      "name": "눈 오는 성탄 마을길",
+      "category": "season",
+      "type": "image"
+    },
     {
       "id": "card-1797547051242",
       "path": "media/1797547019530_gallery-bible-2026-12-18.jpg",
