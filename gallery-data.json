@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:16:19.597Z",
+  "updatedAt": "2026-12-22T22:18:13.469Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797977888862",
+      "path": "media/1797977863704_gallery-bible-2026-12-23-upload.jpg",
+      "name": "베들레헴으로 가는 길",
+      "category": "sky",
+      "type": "image"
+    },
     {
       "id": "card-1797902178029",
       "path": "media/1797902160589_gallery-bible-2026-12-22-upload.jpg",
