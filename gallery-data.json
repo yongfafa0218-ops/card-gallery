@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:58:00.740Z",
+  "updatedAt": "2026-12-22T01:16:19.597Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1797902178029",
+      "path": "media/1797902160589_gallery-bible-2026-12-22-upload.jpg",
+      "name": "동방박사의 별빛 밤길",
+      "category": "sky",
+      "type": "image"
+    },
     {
       "id": "card-1797717479947",
       "path": "media/1797717467605_gallery-nativity-2026-12-20-upload.jpg",
