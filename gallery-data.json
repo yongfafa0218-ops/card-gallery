@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T22:10:02.676Z",
+  "updatedAt": "2026-12-23T22:35:27.183Z",
   "categories": [
     {
       "id": "basic",
@@ -20,6 +20,13 @@
     }
   ],
   "cards": [
+    {
+      "id": "card-1798065325434",
+      "path": "media/1798065301280_gallery-nativity-2026-12-24-upload.jpg",
+      "name": "아기 예수님과 베들레헴의 밤",
+      "category": "sky",
+      "type": "image"
+    },
     {
       "id": "card-1798063801639",
       "path": "media/1798063780479_gallery-xmas-2026-12-24-upload.jpg",
